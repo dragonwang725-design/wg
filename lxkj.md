@@ -405,4 +405,4 @@
 
 ### 二、外文文献
 
-1. Foucault, Michel. Discipline and Punish: The Birth of the Prison[M]. Sheridan, Alan, trans. New York: Vintage Books, 1995.
+1. Foucault, Michel. *Discipline and Punish: The Birth of the Prison*[M]. Sheridan, Alan, trans. New York: Vintage Books, 1995.
