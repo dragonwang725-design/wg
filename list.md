@@ -11,7 +11,7 @@
 - [四、](/T.md)
 - [五、](/TDA三.md)
 - [六、](/TDA/双.md)
-- [七、朝鲜战争出兵决策的战略分析](korean_war_decision_analysis.)
+- [七、朝鲜战争出兵决策的战略分析](korean_war_decision_analysis.md)
 - [八、](/Appendix_.md)
 - [九、](表.md)
 
