@@ -398,21 +398,11 @@
 
 ### 一、中文文献
 
-1. 陈独秀. 敬告青年\[J\]. 新青年, 1915, 1(1): 1-6.
-2. 冯友兰. 中国哲学史\[M\]. 北京: 中华书局, 1961.
-3. 李贽. 藏书\[M\]. 北京: 中华书局, 1959.
-4. 钱穆. 国史大纲\[M\]. 北京: 商务印书馆, 1996.
-5. 汪晖. 现代中国思想的兴起\[M\]. 北京: 生活·读书·新知三联书店, 2004.
-6. 吴毅. 小镇喧嚣：一个乡镇政治运作的演绎与阐释\[M\]. 北京: 生活·读书·新知三联书店, 2007.
-7. 余英时. 中国近代思想史上的激进与保守\[M\]//钱穆与现代中国学术. 桂林: 广西师范大学出版社, 2006: 191-195.
-8. 朱熹. 四书章句集注\[M\]. 北京: 中华书局, 1983.
-9. 庄子. 庄子\[M\]. 北京: 中华书局, 2010.
+1. 李贽. 藏书[M]. 北京: 中华书局, 1959.
+2. 鲁迅. 呐喊[M]. 北京: 人民文学出版社, 1973.
+3. 朱熹. 四书章句集注[M]. 北京: 中华书局, 1983.
+4. 庄子. 庄子[M]. 北京: 中华书局, 2010.
 
 ### 二、外文文献
 
-1. Arendt H. *On Revolution*\[M\]. New York: Penguin Books, 2006.
-2. Dewey J. *Democracy and Education*\[M\]. New York: The Free Press, 1916.
-3. Foucault M. *Discipline and Punish: The Birth of the Prison*\[M\]. Sheridan A, trans. New York: Vintage Books, 1995.
-4. Habermas J. *The Theory of Communicative Action, Volume 1: Reason and the Rationalization of Society*\[M\]. McCarthy T, trans. Boston: Beacon Press, 1984.
-5. Popper K R. *The Open Society and Its Enemies*\[M\]. London: Routledge, 1945.
-6. Weber M. *Economy and Society: An Outline of Interpretive Sociology*\[M\]. Roth G, Wittich C, eds. Berkeley: University of California Press, 1978.
+1. Foucault, Michel. Discipline and Punish: The Birth of the Prison[M]. Sheridan, Alan, trans. New York: Vintage Books, 1995.
